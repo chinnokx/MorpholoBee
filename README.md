@@ -97,7 +97,7 @@ units = "pixels";
 
 > Optionally, you can also choose to run the 3D visualizer I made to help visualize the dynamic point cloud over your time series (it's a crude visualizer but I tried to make it nice! Sorry in advance lol). See the `playViz3D` variable and accompanying variables in that little section for more. 
 
-> Furthermore, you also have the option to automatically save all the critical data from the analysis run neatly to structs I made. Check out the saving section of the preamble of the code for more details on whether you want to flip that switch on or not (see variables `gotData` and `gotFigs`).
+> Furthermore, the critical data automatically get saved from the analysis run neatly to structs I made. But if you want the additional option to write them to custom directories (named by the filename you set) along with complimentary saving of vector files of the figures made from the geometric analyses, then check out the saving section of the preamble of the code for more details on whether you want to flip that switch on or not (see variables `gotData` and `gotFigs`).
 
 3) Run `MorpholoBee.m`.
 > That's all folks! At least for the typical usage of the main script. Feel free to read through all of it if you like as it is very well commented to allow for understanding and manipulation if you want to do fun things with the code like try using different shapes for your surrogates or try using different geometrical and environmental parameters in order to study different physical properties on your structure of interest. Happy hunting o7
