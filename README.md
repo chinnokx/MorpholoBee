@@ -131,7 +131,7 @@ If you use this work, the data, or the core methodology in your research, please
 ### Software Citation
 Additionally, if you specifically use or modify the `MorpholoBee` software package, you can also cite the specific code repository release:
 
-> Nnoka, C. (2026). *MorpholoBee* (v1.0.0). Zenodo. DOI: **10.5281/zenodo.20685593**
+> Nnoka, C. (2026). MorpholoBee v1.0.0: Code, landmark datasets, and videos for geometric-surrogate analysis of insect wing aeroelasticity (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.20685593
 
 ---
 
