@@ -83,7 +83,7 @@ units = "pixels";
 
 ## Quick start
 
-1) Unzip `MorpholoBee_release.zip` into a folder on your MATLAB path.
+1) Unzip `MorpholoBee.zip` into a folder on your MATLAB path.
 
 2) Open `MorpholoBee.m` and set the user parameters near the top:
 - `units` → `"pixels"` or `"real"` (if `"real"`, provide calibration value `s`. See code comments in main script, `MorpholoBee.m` for more.)
