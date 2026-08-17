@@ -4,7 +4,7 @@
 MorpholoBee is a MATLAB workflow that turns tracked wing landmarks (e.g., DeepLabCut keypoints) into **local, triangle-based geometric surrogates** of deformation and aeroelastic load sensitivity. The goal is a practical, noninvasive “first-pass scan” of wing mechanics from video. But beyond wings, this could be used for analysis of any membranous structures for which you have time-varying pose or video data for and can reliably discretize and track moving discretized features.
 
 This code accompanies the manuscript (direct submission):  
-**Nnoka, C., Fernandes, C. F., & Bayandor, J.** *Prescient insect wing aeroelastics from noninvasive, ultralow-cost geometric surrogates.* **PNAS** (2026), submitted.
+**Nnoka, C., Fernandes, C. F., & Bayandor, J.** *Prescient insect wing aeroelastics from noninvasive, ultralow-cost geometric surrogates.* (2026), submitted.
 
 > **Archive vs. live development**  
 > The Zenodo DOI at the end corresponds to the **archived release** used for the PNAS submission.  
